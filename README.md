@@ -4,7 +4,7 @@ This project delivers a quick understanding of personal income, expenses, and sa
 # Prerequisites
 1. Python 3.14 or higher
 2. VS Code with Jupyter Notebook extension (recommended)
-3. 12GB+ VRAM GPU on device for running local LLMs
+3. 6GB+ VRAM GPU on device for running local LLMs
 
 # Install local LLM
 1. Install ollama from ollama.ai
